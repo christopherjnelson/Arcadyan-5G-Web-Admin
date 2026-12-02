@@ -49,6 +49,8 @@ jobs:
           context: .
           load: true
           tags: arcadyan-5g-web-admin:ci
+          # Refresh runtime OS packages even when build layers are cached.
+          no-cache-filters: runtime
           cache-from: type=gha
           cache-to: type=gha,mode=max
       - run: python3 scripts/smoke-docker.py arcadyan-5g-web-admin:ci
