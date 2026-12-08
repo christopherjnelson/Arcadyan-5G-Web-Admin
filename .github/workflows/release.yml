@@ -37,7 +37,7 @@ jobs:
           load: true
           tags: arcadyan-5g-web-admin:release-check
       - run: python3 scripts/smoke-docker.py arcadyan-5g-web-admin:release-check
-      - uses: aquasecurity/trivy-action@38b337fff0a2f984d5be173c99e3f633438167ec
+      - uses: aquasecurity/trivy-action@475ab18123c21804f6ef7a5d0f5c80d7f136cc78
         with:
           version: v0.76.1
           image-ref: arcadyan-5g-web-admin:release-check
